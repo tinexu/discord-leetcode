@@ -42,6 +42,7 @@
     "letter-combinations-of-a-phone-number",
     "linked-list-cycle",
     "longest-increasing-subsequence",
+    "longest-repeating-character-replacement",
     "lru-cache",
     "majority-element",
     "max-area-of-island",
