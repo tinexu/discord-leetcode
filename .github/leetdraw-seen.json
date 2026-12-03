@@ -55,6 +55,7 @@
     "maximum-depth-of-binary-tree",
     "maximum-subarray",
     "median-of-two-sorted-arrays",
+    "merge-intervals",
     "merge-k-sorted-lists",
     "merge-two-sorted-lists",
     "min-cost-climbing-stairs",
