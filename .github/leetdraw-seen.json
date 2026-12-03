@@ -46,6 +46,7 @@
     "last-stone-weight",
     "letter-combinations-of-a-phone-number",
     "linked-list-cycle",
+    "longest-common-prefix",
     "longest-increasing-subsequence",
     "longest-repeating-character-replacement",
     "lru-cache",
