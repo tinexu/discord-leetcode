@@ -38,6 +38,7 @@
     "implement-trie-prefix-tree",
     "integer-to-roman",
     "interleaving-string",
+    "invert-binary-tree",
     "jump-game-ii",
     "kth-largest-element-in-a-stream",
     "kth-smallest-element-in-a-bst",
