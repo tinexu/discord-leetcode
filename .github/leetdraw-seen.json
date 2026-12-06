@@ -52,6 +52,7 @@
     "linked-list-cycle",
     "longest-common-prefix",
     "longest-increasing-subsequence",
+    "longest-palindromic-substring",
     "longest-repeating-character-replacement",
     "lru-cache",
     "majority-element",
