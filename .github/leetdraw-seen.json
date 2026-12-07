@@ -51,6 +51,7 @@
     "letter-combinations-of-a-phone-number",
     "linked-list-cycle",
     "longest-common-prefix",
+    "longest-common-subsequence",
     "longest-consecutive-sequence",
     "longest-increasing-subsequence",
     "longest-palindromic-substring",
