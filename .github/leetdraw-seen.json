@@ -116,6 +116,7 @@
     "two-sum",
     "two-sum-ii-input-array-is-sorted",
     "valid-anagram",
+    "valid-palindrome",
     "valid-parentheses",
     "valid-parenthesis-string",
     "validate-binary-search-tree",
