@@ -83,6 +83,7 @@
     "network-delay-time",
     "non-overlapping-intervals",
     "number-of-1-bits",
+    "number-of-islands",
     "palindrome-partitioning",
     "palindromic-substrings",
     "partition-equal-subset-sum",
