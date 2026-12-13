@@ -52,6 +52,7 @@
     "integer-to-roman",
     "interleaving-string",
     "invert-binary-tree",
+    "jump-game",
     "jump-game-ii",
     "koko-eating-bananas",
     "kth-largest-element-in-a-stream",
