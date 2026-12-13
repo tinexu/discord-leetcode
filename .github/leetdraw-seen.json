@@ -121,6 +121,7 @@
     "set-matrix-zeroes",
     "single-number",
     "sliding-window-maximum",
+    "sort-colors",
     "spiral-matrix",
     "string-to-integer-atoi",
     "subsets",
