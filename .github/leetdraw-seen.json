@@ -1,6 +1,7 @@
 {
   "seen": [
     "course-schedule-ii",
-    "longest-common-prefix"
+    "longest-common-prefix",
+    "maximum-subarray"
   ]
 }
