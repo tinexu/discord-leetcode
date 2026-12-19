@@ -19,6 +19,7 @@
     "same-tree",
     "task-scheduler",
     "valid-anagram",
+    "word-ladder",
     "word-search-ii"
   ]
 }
