@@ -15,6 +15,7 @@
     "merge-k-sorted-lists",
     "minimum-window-substring",
     "multiply-strings",
+    "partition-labels",
     "reconstruct-itinerary",
     "regular-expression-matching",
     "same-tree",
