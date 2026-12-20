@@ -10,6 +10,7 @@
     "largest-rectangle-in-histogram",
     "longest-common-prefix",
     "longest-repeating-character-replacement",
+    "lru-cache",
     "maximum-subarray",
     "merge-k-sorted-lists",
     "minimum-window-substring",
