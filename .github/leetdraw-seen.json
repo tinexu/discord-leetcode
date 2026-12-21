@@ -23,6 +23,7 @@
     "same-tree",
     "string-to-integer-atoi",
     "task-scheduler",
+    "trapping-rain-water",
     "valid-anagram",
     "word-ladder",
     "word-search-ii"
