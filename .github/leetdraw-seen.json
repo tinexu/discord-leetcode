@@ -21,6 +21,7 @@
     "partition-labels",
     "reconstruct-itinerary",
     "regular-expression-matching",
+    "reverse-nodes-in-k-group",
     "same-tree",
     "string-to-integer-atoi",
     "task-scheduler",
