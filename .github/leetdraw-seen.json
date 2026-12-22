@@ -18,6 +18,7 @@
     "merge-k-sorted-lists",
     "minimum-window-substring",
     "multiply-strings",
+    "n-queens",
     "partition-labels",
     "permutation-in-string",
     "reconstruct-itinerary",
