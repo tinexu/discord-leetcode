@@ -27,6 +27,7 @@
     "regular-expression-matching",
     "reverse-nodes-in-k-group",
     "same-tree",
+    "serialize-and-deserialize-binary-tree",
     "string-to-integer-atoi",
     "task-scheduler",
     "trapping-rain-water",
