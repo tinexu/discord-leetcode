@@ -33,6 +33,7 @@
     "same-tree",
     "serialize-and-deserialize-binary-tree",
     "string-to-integer-atoi",
+    "swim-in-rising-water",
     "task-scheduler",
     "trapping-rain-water",
     "valid-anagram",
