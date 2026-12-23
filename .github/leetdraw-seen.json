@@ -1,6 +1,7 @@
 {
   "seen": [
     "balanced-binary-tree",
+    "binary-search",
     "binary-tree-right-side-view",
     "burst-balloons",
     "clone-graph",
