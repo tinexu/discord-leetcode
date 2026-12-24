@@ -33,6 +33,7 @@
     "reverse-nodes-in-k-group",
     "same-tree",
     "serialize-and-deserialize-binary-tree",
+    "sliding-window-maximum",
     "string-to-integer-atoi",
     "swim-in-rising-water",
     "task-scheduler",
