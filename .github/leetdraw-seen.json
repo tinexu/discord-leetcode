@@ -32,6 +32,7 @@
     "permutation-in-string",
     "reconstruct-itinerary",
     "regular-expression-matching",
+    "reverse-integer",
     "reverse-nodes-in-k-group",
     "same-tree",
     "serialize-and-deserialize-binary-tree",
