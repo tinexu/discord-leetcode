@@ -29,6 +29,7 @@
     "maximum-subarray",
     "median-of-two-sorted-arrays",
     "merge-k-sorted-lists",
+    "merge-two-sorted-lists",
     "minimum-window-substring",
     "multiply-strings",
     "n-queens",
