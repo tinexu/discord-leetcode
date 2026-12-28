@@ -28,6 +28,7 @@
     "longest-common-prefix",
     "longest-common-subsequence",
     "longest-increasing-subsequence",
+    "longest-palindromic-substring",
     "longest-repeating-character-replacement",
     "lru-cache",
     "maximum-subarray",
