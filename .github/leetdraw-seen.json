@@ -39,6 +39,7 @@
     "merge-k-sorted-lists",
     "merge-two-sorted-lists",
     "minimum-window-substring",
+    "missing-number",
     "multiply-strings",
     "n-queens",
     "non-overlapping-intervals",
