@@ -50,6 +50,7 @@
     "remove-nth-node-from-end-of-list",
     "reverse-integer",
     "reverse-nodes-in-k-group",
+    "rotate-image",
     "same-tree",
     "serialize-and-deserialize-binary-tree",
     "single-number",
