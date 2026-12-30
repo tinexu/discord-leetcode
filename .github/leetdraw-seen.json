@@ -20,6 +20,7 @@
     "find-median-from-data-stream",
     "find-the-duplicate-number",
     "find-the-index-of-the-first-occurrence-in-a-string",
+    "group-anagrams",
     "hand-of-straights",
     "happy-number",
     "implement-trie-prefix-tree",
