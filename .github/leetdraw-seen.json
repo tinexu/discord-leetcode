@@ -45,6 +45,7 @@
     "median-of-two-sorted-arrays",
     "merge-k-sorted-lists",
     "merge-two-sorted-lists",
+    "min-cost-climbing-stairs",
     "minimum-window-substring",
     "missing-number",
     "multiply-strings",
