@@ -67,6 +67,7 @@
     "string-to-integer-atoi",
     "subsets-ii",
     "sum-of-two-integers",
+    "surrounded-regions",
     "swim-in-rising-water",
     "task-scheduler",
     "time-based-key-value-store",
